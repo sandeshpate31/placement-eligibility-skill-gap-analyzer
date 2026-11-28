@@ -1,0 +1,23 @@
+[
+  {
+    "role_name": "Python Backend Developer",
+    "min_percentage": 60,
+    "min_cgpa": 6.0,
+    "min_skill_match": 75,
+    "required_skills": ["Python", "SQL", "Git", "FastAPI"]
+  },
+  {
+    "role_name": "Data Analyst",
+    "min_percentage": 55,
+    "min_cgpa": 5.5,
+    "min_skill_match": 60,
+    "required_skills": ["Python", "SQL", "NumPy", "Pandas", "Excel"]
+  },
+  {
+    "role_name": "GenAI Engineer",
+    "min_percentage": 65,
+    "min_cgpa": 6.5,
+    "min_skill_match": 60,
+    "required_skills": ["Python", "Machine Learning", "LLM", "Prompt Engineering", "FastAPI"]
+  }
+]

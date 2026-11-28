@@ -1,0 +1,35 @@
+test_analyse_and_summary (test_application.TestEligibility.test_analyse_and_summary) ... ok
+test_cgpa_only_student (test_application.TestEligibility.test_cgpa_only_student) ... ok
+test_low_percentage_is_reported (test_application.TestEligibility.test_low_percentage_is_reported) ... ok
+test_meets_all_criteria (test_application.TestEligibility.test_meets_all_criteria) ... ok
+test_name_and_programme_do_not_change_result (test_application.TestEligibility.test_name_and_programme_do_not_change_result) ... ok
+test_skill_gap_and_boundary (test_application.TestEligibility.test_skill_gap_and_boundary) ... ok
+test_bad_rows_skipped_good_rows_kept (test_application.TestLoaders.test_bad_rows_skipped_good_rows_kept) ... ok
+test_empty_students_file (test_application.TestLoaders.test_empty_students_file) ... ok
+test_invalid_taxonomy_file (test_application.TestLoaders.test_invalid_taxonomy_file) ... ok
+test_jobs_bad_json_and_not_list (test_application.TestLoaders.test_jobs_bad_json_and_not_list) ... ok
+test_jobs_invalid_role_skipped (test_application.TestLoaders.test_jobs_invalid_role_skipped) ... ok
+test_missing_column (test_application.TestLoaders.test_missing_column) ... ok
+test_missing_students_file (test_application.TestLoaders.test_missing_students_file) ... ok
+test_sample_files_load (test_application.TestLoaders.test_sample_files_load) ... ok
+test_csv_report_columns_and_rows (test_application.TestReport.test_csv_report_columns_and_rows) ... ok
+test_csv_report_unwritable_path (test_application.TestReport.test_csv_report_unwritable_path) ... ok
+test_format_table (test_application.TestReport.test_format_table) ... ok
+test_match_edge_no_required_skills (test_application.TestSkills.test_match_edge_no_required_skills) ... ok
+test_match_full_partial_none (test_application.TestSkills.test_match_full_partial_none) ... ok
+test_normalise_case_spaces_alias (test_application.TestSkills.test_normalise_case_spaces_alias) ... ok
+test_parse_skill_list_removes_duplicates_and_blanks (test_application.TestSkills.test_parse_skill_list_removes_duplicates_and_blanks) ... ok
+test_empty_category (test_application.TestTaxonomyRecursion.test_empty_category) ... ok
+test_several_nested_levels (test_application.TestTaxonomyRecursion.test_several_nested_levels) ... ok
+test_single_child (test_application.TestTaxonomyRecursion.test_single_child) ... ok
+test_validate_taxonomy (test_application.TestTaxonomyRecursion.test_validate_taxonomy) ... ok
+test_job_validation (test_application.TestValidators.test_job_validation) ... ok
+test_parse_number_invalid (test_application.TestValidators.test_parse_number_invalid) ... ok
+test_parse_number_valid_and_blank (test_application.TestValidators.test_parse_number_valid_and_blank) ... ok
+test_student_row_needs_a_score (test_application.TestValidators.test_student_row_needs_a_score) ... ok
+test_student_row_wrong_column_count (test_application.TestValidators.test_student_row_wrong_column_count) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.009s
+
+OK

@@ -1,0 +1,31 @@
+﻿student_id,name,programme,role,academic_checked,skill_match_percent,matched_skills,missing_skills,unmet_criteria,status
+S001,Aarav Sharma,MCA,Python Backend Developer,Percentage 78.5,100.0,python; sql; git; fastapi,None,None,MEETS CRITERIA
+S002,Priya Nair,MCA,Python Backend Developer,"Percentage 82, CGPA 8.1",50.0,python; sql,git; fastapi,Skill match 50% < required 75%,DOES NOT MEET
+S003,Rohan Verma,BCA,Python Backend Developer,Percentage 58,50.0,sql; git,python; fastapi,Percentage 58 < required 60; Skill match 50% < required 75%,DOES NOT MEET
+S004,Sneha Kulkarni,MCA,Python Backend Developer,CGPA 7.4,50.0,python; fastapi,sql; git,Skill match 50% < required 75%,DOES NOT MEET
+S005,Imran Sheikh,MCA,Python Backend Developer,"Percentage 71, CGPA 7",50.0,python; git,sql; fastapi,Skill match 50% < required 75%,DOES NOT MEET
+S006,Divya Menon,MSc IT,Python Backend Developer,Percentage 64.2,25.0,sql,python; git; fastapi,Skill match 25% < required 75%,DOES NOT MEET
+S007,Karan Patil,MCA,Python Backend Developer,"Percentage 49, CGPA 5",25.0,python,sql; git; fastapi,Percentage 49 < required 60; CGPA 5 < required 6; Skill match 25% < required 75%,DOES NOT MEET
+S008,Meera Joshi,MCA,Python Backend Developer,"Percentage 88, CGPA 9",75.0,python; git; fastapi,sql,None,MEETS CRITERIA
+S009,Arjun Reddy,MCA,Python Backend Developer,CGPA 6.2,25.0,git,python; sql; fastapi,Skill match 25% < required 75%,DOES NOT MEET
+S010,Fatima Khan,MCA,Python Backend Developer,"Percentage 69, CGPA 7.2",50.0,python; sql,git; fastapi,Skill match 50% < required 75%,DOES NOT MEET
+S001,Aarav Sharma,MCA,Data Analyst,Percentage 78.5,40.0,python; sql,numpy; pandas; excel,Skill match 40% < required 60%,DOES NOT MEET
+S002,Priya Nair,MCA,Data Analyst,"Percentage 82, CGPA 8.1",100.0,python; sql; numpy; pandas; excel,None,None,MEETS CRITERIA
+S003,Rohan Verma,BCA,Data Analyst,Percentage 58,20.0,sql,python; numpy; pandas; excel,Skill match 20% < required 60%,DOES NOT MEET
+S004,Sneha Kulkarni,MCA,Data Analyst,CGPA 7.4,20.0,python,sql; numpy; pandas; excel,Skill match 20% < required 60%,DOES NOT MEET
+S005,Imran Sheikh,MCA,Data Analyst,"Percentage 71, CGPA 7",40.0,python; numpy,sql; pandas; excel,Skill match 40% < required 60%,DOES NOT MEET
+S006,Divya Menon,MSc IT,Data Analyst,Percentage 64.2,40.0,sql; excel,python; numpy; pandas,Skill match 40% < required 60%,DOES NOT MEET
+S007,Karan Patil,MCA,Data Analyst,"Percentage 49, CGPA 5",20.0,python,sql; numpy; pandas; excel,Percentage 49 < required 55; CGPA 5 < required 5.5; Skill match 20% < required 60%,DOES NOT MEET
+S008,Meera Joshi,MCA,Data Analyst,"Percentage 88, CGPA 9",20.0,python,sql; numpy; pandas; excel,Skill match 20% < required 60%,DOES NOT MEET
+S009,Arjun Reddy,MCA,Data Analyst,CGPA 6.2,0.0,None,python; sql; numpy; pandas; excel,Skill match 0% < required 60%,DOES NOT MEET
+S010,Fatima Khan,MCA,Data Analyst,"Percentage 69, CGPA 7.2",80.0,python; sql; numpy; pandas,excel,None,MEETS CRITERIA
+S001,Aarav Sharma,MCA,GenAI Engineer,Percentage 78.5,40.0,python; fastapi,machine learning; llm; prompt engineering,Skill match 40% < required 60%,DOES NOT MEET
+S002,Priya Nair,MCA,GenAI Engineer,"Percentage 82, CGPA 8.1",20.0,python,machine learning; llm; prompt engineering; fastapi,Skill match 20% < required 60%,DOES NOT MEET
+S003,Rohan Verma,BCA,GenAI Engineer,Percentage 58,0.0,None,python; machine learning; llm; prompt engineering; fastapi,Percentage 58 < required 65; Skill match 0% < required 60%,DOES NOT MEET
+S004,Sneha Kulkarni,MCA,GenAI Engineer,CGPA 7.4,100.0,python; machine learning; llm; prompt engineering; fastapi,None,None,MEETS CRITERIA
+S005,Imran Sheikh,MCA,GenAI Engineer,"Percentage 71, CGPA 7",20.0,python,machine learning; llm; prompt engineering; fastapi,Skill match 20% < required 60%,DOES NOT MEET
+S006,Divya Menon,MSc IT,GenAI Engineer,Percentage 64.2,0.0,None,python; machine learning; llm; prompt engineering; fastapi,Percentage 64.2 < required 65; Skill match 0% < required 60%,DOES NOT MEET
+S007,Karan Patil,MCA,GenAI Engineer,"Percentage 49, CGPA 5",20.0,python,machine learning; llm; prompt engineering; fastapi,Percentage 49 < required 65; CGPA 5 < required 6.5; Skill match 20% < required 60%,DOES NOT MEET
+S008,Meera Joshi,MCA,GenAI Engineer,"Percentage 88, CGPA 9",80.0,python; machine learning; llm; fastapi,prompt engineering,None,MEETS CRITERIA
+S009,Arjun Reddy,MCA,GenAI Engineer,CGPA 6.2,0.0,None,python; machine learning; llm; prompt engineering; fastapi,CGPA 6.2 < required 6.5; Skill match 0% < required 60%,DOES NOT MEET
+S010,Fatima Khan,MCA,GenAI Engineer,"Percentage 69, CGPA 7.2",20.0,python,machine learning; llm; prompt engineering; fastapi,Skill match 20% < required 60%,DOES NOT MEET

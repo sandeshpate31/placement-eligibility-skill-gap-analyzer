@@ -1,0 +1,9 @@
+student_id,name,programme,percentage,cgpa,skills
+S001,Aarav Sharma,MCA,78.5,,Python; SQL; Git; FastAPI
+S002,Priya Nair,MCA,eighty,8.1,Python; Pandas
+S003,,BCA,58,,Java; SQL
+S004,Sneha Kulkarni,MCA,,,Python; Machine Learning
+S005,Imran Sheikh,MCA,150,7.0,Python; NumPy
+S006,Divya Menon,MSc IT,64.2,6.5
+S001,Duplicate Student,MCA,70,,Python
+S008,Meera Joshi,MCA,88,9.0,Python; ML; LLMs; FastAPI; Git

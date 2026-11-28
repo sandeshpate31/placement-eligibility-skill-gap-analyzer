@@ -1,0 +1,40 @@
+{
+  "Programming": {
+    "Python": {
+      "FastAPI": {},
+      "NumPy": {},
+      "Pandas": {},
+      "Matplotlib": {}
+    },
+    "Java": {},
+    "Web": {
+      "HTML": {},
+      "CSS": {},
+      "JavaScript": {
+        "NodeJS": {}
+      }
+    }
+  },
+  "Data": {
+    "SQL": {
+      "PostgreSQL": {}
+    },
+    "Excel": {},
+    "Power BI": {}
+  },
+  "AI": {
+    "Machine Learning": {},
+    "LLM": {
+      "Prompt Engineering": {}
+    }
+  },
+  "Tools": {
+    "Git": {
+      "GitHub": {}
+    },
+    "Linux": {
+      "Bash": {}
+    },
+    "Docker": {}
+  }
+}

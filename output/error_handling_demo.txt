@@ -1,0 +1,27 @@
+### 1) Bad rows in CSV (python main.py --students data/students_with_errors.csv)
+
+======================================================================
+SKIPPED STUDENT ROWS (invalid data)
+======================================================================
++---+------------------------------------------------------+
+| # | Problem                                              |
++---+------------------------------------------------------+
+| 1 | Line 3: percentage 'eighty' is not a number          |
+| 2 | Line 4: name is empty for student S003               |
+| 3 | Line 5: student S004 has neither percentage nor cgpa |
+| 4 | Line 6: percentage 150 must be between 0 and 100     |
+| 5 | Line 7: wrong number of columns in this row          |
+| 6 | Line 8: duplicate student_id S001                    |
++---+------------------------------------------------------+
+
+======================================================================
+
+### 2) Missing file (python main.py --students nofile.csv)
+ERROR: Students file not found: nofile.csv
+
+### 3) Missing column (python main.py --students data/students_missing_column.csv)
+ERROR: Students file is missing column(s): cgpa
+
+### 4) Malformed jobs file
+python main.py --jobs bad.json
+ERROR: Jobs file is not valid JSON (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))

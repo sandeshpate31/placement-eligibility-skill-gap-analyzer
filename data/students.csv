@@ -1,0 +1,11 @@
+student_id,name,programme,percentage,cgpa,skills
+S001,Aarav Sharma,MCA,78.5,,Python; SQL; Git; FastAPI; Linux
+S002,Priya Nair,MCA,82,8.1,py; Pandas; NumPy; SQL; Excel
+S003,Rohan Verma,BCA,58,,Java; SQL; Git
+S004,Sneha Kulkarni,MCA,,7.4,Python; Machine Learning; LLM; Prompt Engineering; Fast API
+S005,Imran Sheikh,MCA,71,7.0,Python; NumPy; Git; GitHub
+S006,Divya Menon,MSc IT,64.2,,SQL; Excel; Power BI
+S007,Karan Patil,MCA,49,5.0,Python; HTML; CSS
+S008,Meera Joshi,MCA,88,9.0,PYTHON ; ml; LLMs; FastAPI; Git; Docker
+S009,Arjun Reddy,MCA,,6.2,Linux; Git; Bash
+S010,Fatima Khan,MCA,69,7.2,Python; SQL; Pandas; NumPy; Matplotlib

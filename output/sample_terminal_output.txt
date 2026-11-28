@@ -1,0 +1,104 @@
+
+======================================================================
+SKILL CATEGORIES (recursive display)
+======================================================================
+- Programming
+    - Python
+        - FastAPI
+        - NumPy
+        - Pandas
+        - Matplotlib
+    - Java
+    - Web
+        - HTML
+        - CSS
+        - JavaScript
+            - NodeJS
+- Data
+    - SQL
+        - PostgreSQL
+    - Excel
+    - Power BI
+- AI
+    - Machine Learning
+    - LLM
+        - Prompt Engineering
+- Tools
+    - Git
+        - GitHub
+    - Linux
+        - Bash
+    - Docker
+
+Total names in skill tree (counted recursively): 27
+
+======================================================================
+ROLE: Python Backend Developer  |  min % 60, min CGPA 6, min skill match 75%
+======================================================================
+Required skills: python, sql, git, fastapi
++------+----------------+---------+----------------------+------------------------------------------------+----------------+
+| ID   | Name           | Match % | Missing skills       | Unmet criteria                                 | Status         |
++------+----------------+---------+----------------------+------------------------------------------------+----------------+
+| S001 | Aarav Sharma   | 100.0   | None                 | None                                           | MEETS CRITERIA |
+| S002 | Priya Nair     | 50.0    | git; fastapi         | Skill match 50% < required 75%                 | DOES NOT MEET  |
+| S003 | Rohan Verma    | 50.0    | python; fastapi      | Percentage 58 < required 60; Skill match 50... | DOES NOT MEET  |
+| S004 | Sneha Kulkarni | 50.0    | sql; git             | Skill match 50% < required 75%                 | DOES NOT MEET  |
+| S005 | Imran Sheikh   | 50.0    | sql; fastapi         | Skill match 50% < required 75%                 | DOES NOT MEET  |
+| S006 | Divya Menon    | 25.0    | python; git; fastapi | Skill match 25% < required 75%                 | DOES NOT MEET  |
+| S007 | Karan Patil    | 25.0    | sql; git; fastapi    | Percentage 49 < required 60; CGPA 5 < requi... | DOES NOT MEET  |
+| S008 | Meera Joshi    | 75.0    | sql                  | None                                           | MEETS CRITERIA |
+| S009 | Arjun Reddy    | 25.0    | python; sql; fastapi | Skill match 25% < required 75%                 | DOES NOT MEET  |
+| S010 | Fatima Khan    | 50.0    | git; fastapi         | Skill match 50% < required 75%                 | DOES NOT MEET  |
++------+----------------+---------+----------------------+------------------------------------------------+----------------+
+
+======================================================================
+ROLE: Data Analyst  |  min % 55, min CGPA 5.5, min skill match 60%
+======================================================================
+Required skills: python, sql, numpy, pandas, excel
++------+----------------+---------+--------------------------------+------------------------------------------------+----------------+
+| ID   | Name           | Match % | Missing skills                 | Unmet criteria                                 | Status         |
++------+----------------+---------+--------------------------------+------------------------------------------------+----------------+
+| S001 | Aarav Sharma   | 40.0    | numpy; pandas; excel           | Skill match 40% < required 60%                 | DOES NOT MEET  |
+| S002 | Priya Nair     | 100.0   | None                           | None                                           | MEETS CRITERIA |
+| S003 | Rohan Verma    | 20.0    | python; numpy; pandas; excel   | Skill match 20% < required 60%                 | DOES NOT MEET  |
+| S004 | Sneha Kulkarni | 20.0    | sql; numpy; pandas; excel      | Skill match 20% < required 60%                 | DOES NOT MEET  |
+| S005 | Imran Sheikh   | 40.0    | sql; pandas; excel             | Skill match 40% < required 60%                 | DOES NOT MEET  |
+| S006 | Divya Menon    | 40.0    | python; numpy; pandas          | Skill match 40% < required 60%                 | DOES NOT MEET  |
+| S007 | Karan Patil    | 20.0    | sql; numpy; pandas; excel      | Percentage 49 < required 55; CGPA 5 < requi... | DOES NOT MEET  |
+| S008 | Meera Joshi    | 20.0    | sql; numpy; pandas; excel      | Skill match 20% < required 60%                 | DOES NOT MEET  |
+| S009 | Arjun Reddy    | 0.0     | python; sql; numpy; pandas;... | Skill match 0% < required 60%                  | DOES NOT MEET  |
+| S010 | Fatima Khan    | 80.0    | excel                          | None                                           | MEETS CRITERIA |
++------+----------------+---------+--------------------------------+------------------------------------------------+----------------+
+
+======================================================================
+ROLE: GenAI Engineer  |  min % 65, min CGPA 6.5, min skill match 60%
+======================================================================
+Required skills: python, machine learning, llm, prompt engineering, fastapi
++------+----------------+---------+--------------------------------+------------------------------------------------+----------------+
+| ID   | Name           | Match % | Missing skills                 | Unmet criteria                                 | Status         |
++------+----------------+---------+--------------------------------+------------------------------------------------+----------------+
+| S001 | Aarav Sharma   | 40.0    | machine learning; llm; prom... | Skill match 40% < required 60%                 | DOES NOT MEET  |
+| S002 | Priya Nair     | 20.0    | machine learning; llm; prom... | Skill match 20% < required 60%                 | DOES NOT MEET  |
+| S003 | Rohan Verma    | 0.0     | python; machine learning; l... | Percentage 58 < required 65; Skill match 0%... | DOES NOT MEET  |
+| S004 | Sneha Kulkarni | 100.0   | None                           | None                                           | MEETS CRITERIA |
+| S005 | Imran Sheikh   | 20.0    | machine learning; llm; prom... | Skill match 20% < required 60%                 | DOES NOT MEET  |
+| S006 | Divya Menon    | 0.0     | python; machine learning; l... | Percentage 64.2 < required 65; Skill match ... | DOES NOT MEET  |
+| S007 | Karan Patil    | 20.0    | machine learning; llm; prom... | Percentage 49 < required 65; CGPA 5 < requi... | DOES NOT MEET  |
+| S008 | Meera Joshi    | 80.0    | prompt engineering             | None                                           | MEETS CRITERIA |
+| S009 | Arjun Reddy    | 0.0     | python; machine learning; l... | CGPA 6.2 < required 6.5; Skill match 0% < r... | DOES NOT MEET  |
+| S010 | Fatima Khan    | 20.0    | machine learning; llm; prom... | Skill match 20% < required 60%                 | DOES NOT MEET  |
++------+----------------+---------+--------------------------------+------------------------------------------------+----------------+
+
+======================================================================
+SUMMARY BY ROLE
+======================================================================
++--------------------------+----------+-------+---------------+
+| Role                     | Students | Meets | Does not meet |
++--------------------------+----------+-------+---------------+
+| Python Backend Developer | 10       | 2     | 8             |
+| Data Analyst             | 10       | 2     | 8             |
+| GenAI Engineer           | 10       | 2     | 8             |
++--------------------------+----------+-------+---------------+
+
+Full CSV report saved to: ./output/placement_report.csv
+Students read: 10 | Rows skipped: 0 | Roles: 3
